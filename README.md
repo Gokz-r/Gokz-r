@@ -16,12 +16,6 @@ I am a cybersecurity researcher specializing in **software supply-chain & proven
 
 ---
 
-#### 🛡️ Published CVEs & Security Advisories
-* **CVE-2026-147365** (`GHSA-2mhm-hpgm-wp93`) — *Moby / BuildKit*: Ambiguous Git ref names can poison the build cache
-* **CVE-2026-147366** (`GHSA-9524-c648-7r6j`) — *Moby / BuildKit*: Malicious Git server can poison the build cache through tag metadata
-
----
-
 #### 🏛️ Publication Venues
 My research spans peer-reviewed cryptography, hardware security, and emerging technology journals and conferences, including:
 

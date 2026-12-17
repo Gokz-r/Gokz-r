@@ -8,7 +8,7 @@ I am a cybersecurity researcher specializing in **software supply-chain & proven
 
 #### 🔬 Expertise & Focus Areas
 
-* **Software Supply-Chain & Provenance Security:** Vulnerability research across build systems, container/artifact provenance verification ecosystems (Sigstore, SLSA, in-toto, TUF), and coordinated vulnerability disclosure.
+* **Software Supply-Chain & Provenance Security:** Vulnerability research across build systems, container/artifact provenance verification ecosystems, and coordinated vulnerability disclosure.
 * **Post-Quantum Cryptography & Cryptanalysis:** Plaintext-checking (PC) oracle attacks, side-channel leakage evaluation, and physical security of lattice-based KEMs (Kyber / ML-KEM).
 * **AI Security & In-Memory Computing:** Encrypted inference and hardware-accelerated cryptographic architectures.
 * **Hardware Vulnerability Analysis:** Physical security testing, side-channel analysis, and hardware primitive evaluation (PUFs/TRNGs) across embedded and secure architectures.
